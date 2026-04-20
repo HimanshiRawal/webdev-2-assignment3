@@ -1,0 +1,237 @@
+/* Base */
+* { box-sizing: border-box; }
+* { transition: all 0.2s ease-in-out; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+}
+
+/* Layout */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Header */
+.header { text-align: center; margin-bottom: 32px; }
+
+.header-sub {
+  color: #c4b5fd;
+  letter-spacing: 0.2em;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.header-title {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.header-title .muted { color: #e0e7ff; }
+
+.header-title .accent {
+  color: #a78bfa;
+  text-shadow: 0 0 15px rgba(167, 139, 250, 0.7);
+}
+
+.header-divider {
+  height: 2px;
+  margin-top: 12px;
+  background: linear-gradient(90deg, transparent, #a78bfa, transparent);
+  opacity: 0.6;
+}
+
+/* Form */
+.form {
+  margin-bottom: 24px;
+  background: #1e1b4b;
+  border: 1px solid #4338ca;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 0 20px rgba(167, 139, 250, 0.2);
+}
+
+.form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.form-title {
+  color: #c4b5fd;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
+.form-badge {
+  color: #a78bfa;
+  font-size: 11px;
+}
+
+.form-row { display: flex; gap: 10px; }
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: 1px solid #6366f1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #f1f5f9;
+  outline: none;
+}
+
+.input.small { max-width: 140px; }
+
+.input:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.5);
+}
+
+.btn {
+  background: #a78bfa;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover { background: #8b5cf6; }
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Summary */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 16px 0 20px;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+.card {
+  background: #1e1b4b;
+  border: 1px solid #4338ca;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(167, 139, 250, 0.3);
+}
+
+.title {
+  color: #c4b5fd;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  margin-bottom: 6px;
+}
+
+.value {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.cyan { color: #a78bfa; }
+.green { color: #22c55e; }
+.red { color: #ef4444; }
+
+/* Table */
+.table-wrap {
+  background: #1e1b4b;
+  border: 1px solid #4338ca;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead tr {
+  color: #c4b5fd;
+  border-bottom: 1px solid #4338ca;
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: 14px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #2e2a5e;
+}
+
+.table tbody tr:hover {
+  background: rgba(99, 102, 241, 0.2);
+}
+
+.score {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+/* Row actions */
+.row-actions { display: flex; gap: 8px; align-items: center; }
+
+.link-btn {
+  background: transparent;
+  border: none;
+  color: #c4b5fd;
+  cursor: pointer;
+}
+
+.link-btn:hover { color: #a78bfa; }
+
+/* Footer */
+.footer {
+  margin-top: 32px;
+  border-top: 1px solid #4338ca;
+  padding-top: 16px;
+}
+
+.footer-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .footer-row { flex-direction: row; }
+}
+
+.footer small { color: #c4b5fd; }
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(167,139,250,0.5);
+  color: #a78bfa;
+  font-size: 11px;
+  box-shadow: 0 0 10px rgba(167,139,250,0.3);
+}
+
+.footer-divider {
+  height: 1px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, transparent, #a78bfa, transparent);
+  opacity: 0.5;
+}
